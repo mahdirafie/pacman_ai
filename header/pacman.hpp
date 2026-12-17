@@ -5,6 +5,7 @@
 #include "tile.hpp"
 #include "timer.hpp"
 #include "animation.hpp"
+#include <array>
 
 class Pacman
 {
